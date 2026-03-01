@@ -28,6 +28,7 @@ class TerminalSnake < Formula
     odie "terminal-snake binary not found in release archive" if binary.nil?
 
     bin.install binary => "terminal-snake"
+    bin.install_symlink "terminal-snake" => "tsnake"
   end
 
   test do
