@@ -1,26 +1,25 @@
 class TerminalSnake < Formula
   desc "Retro cross-platform terminal Snake game"
   homepage "https://github.com/tfmalt/terminal-snake"
-  version "0.6.26"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.6.26/terminal-snake-v0.6.26-aarch64-apple-darwin.tar.gz"
-      sha256 "2b93ed8d78580f1581a76d72a5a271b36085059c8f9b01f4ef47604b81d96e44"
+      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.8.16/terminal-snake-v0.8.16-aarch64-apple-darwin.tar.gz"
+      sha256 "07272bc9a968c6c76cec11f76bd091c36b6ba5bb7ac464d7fdc981e32020cec3"
     else
-      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.6.26/terminal-snake-v0.6.26-x86_64-apple-darwin.tar.gz"
-      sha256 "f6818eb9fe3764e715d12757c406fc6a5b269f05e77278bd33456d9931167332"
+      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.8.16/terminal-snake-v0.8.16-x86_64-apple-darwin.tar.gz"
+      sha256 "a4c892a5c6f4d1aec4f2c8028356750648381208cb3039ced7b5f347affd0f97"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.6.26/terminal-snake-v0.6.26-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "79da576919a342562008bf27cd98d7e3af861d74aecf6cc514c4c265fd3b85ee"
+      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.8.16/terminal-snake-v0.8.16-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4201e4e7d88d7df939ffd1e572a7b7e5d703087032c953271b62e672fc5e6868"
     else
-      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.6.26/terminal-snake-v0.6.26-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "094974573d924cd0be4afd20d59765a033a60307d96b31f022c1997085c597ab"
+      url "https://github.com/tfmalt/terminal-snake/releases/download/v0.8.16/terminal-snake-v0.8.16-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5d7bfad62a7cde86ebedd5492af358a5f44cee58609e352ce338c03a2f2b9065"
     end
   end
 
@@ -32,6 +31,6 @@ class TerminalSnake < Formula
   end
 
   test do
-    system "#{bin}/terminal-snake", "--help"
+    system bin/"terminal-snake", "--help"
   end
 end
